@@ -155,7 +155,7 @@ gem "premailer-rails"
 
 gem "doorkeeper", "~> 5.8"
 
-gem "inertia_rails", "~> 3.21"
+gem "inertia_rails", "~> 3.24"
 
 gem "vite_rails", "~> 3.11"
 
