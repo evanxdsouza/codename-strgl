@@ -53,7 +53,7 @@ gem "dotenv-rails"
 
 # Authentication
 # gem "oauth2"
-gem "jwt", "~> 3.1"
+gem "jwt", "~> 3.3"
 
 # Added from the code block
 gem "http"
